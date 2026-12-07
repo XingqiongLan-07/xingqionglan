@@ -2,352 +2,121 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>星琼岚Sat - 轨道站点</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>能源开发与气候治理 | 第9组</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body {
-            margin: 0;
-            height: 100vh;
-            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1950&q=80");
-            background-size: cover;
-            background-attachment: fixed;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            color: #fff;
-            overflow-x: hidden;
-        }
-        .content {
-            z-index: 1;
-            width: 100%;
-            max-width: 1200px;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .logo {
-            position: fixed;
-            top: 20px;
-            left: 20px;
-            font-size: 24px;
-            font-weight: bold;
-            color: #66CCFF;
-            background-color: rgba(0, 0, 0, 0.5);
-            padding: 5px 10px;
-            border-radius: 5px;
-        }
-        .card {
-            background: rgba(0, 0, 0, 0.45);
-            border-radius: 12px;
-            padding: 20px;
-            backdrop-filter: blur(4px);
-            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
-            margin: 20px 0;
-            width: 100%;
-            max-width: 600px;
-            text-align: center;
-        }
-        h1 {
-            font-size: 28px;
-            margin-bottom: 10px;
-        }
-        p {
-            font-size: 16px;
-            margin-bottom: 15px;
-            line-height: 1.6;
-        }
-        .btn-container {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 20px;
-        }
-        .btn {
-            padding: 10px 20px;
-            background: linear-gradient(135deg, #00c3ff, #00e5ff);
-            color: white;
-            border: none;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-        .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(0, 195, 255, 0.5);
-        }
-        .story {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: rgba(0, 0, 0, 0.5);
-            border-radius: 10px;
-            color: white;
-            font-size: 16px;
-            line-height: 1.6;
-            overflow-y: auto;
-            max-height: 400px;
-        }
-        .about {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: rgba(0, 0, 0, 0.5);
-            border-radius: 10px;
-            color: white;
-            font-size: 16px;
-            line-height: 1.6;
-        }
-        .contact-form {
-            max-width: 600px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: rgba(0, 0, 0, 0.5);
-            border-radius: 10px;
-            color: white;
-            font-size: 16px;
-            line-height: 1.6;
-        }
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            margin-top: 20px;
-        }
-        .social-btn {
-            padding: 10px 20px;
-            background: #66CCFF;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
-        .social-btn:hover {
-            background: #3399CC;
-        }
-        .image-gallery {
-            max-width: 1000px;
-            margin: 40px auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 20px;
-        }
-        .gallery-item {
-            height: 200px;
-            background-color: rgba(255, 255, 255, 0.1);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.3s ease;
-        }
-        .gallery-item img:hover {
-            transform: scale(1.05);
-        }
-        .signature {
-            margin-top: 40px;
-            font-style: italic;
-            color: #66CCFF;
-            text-align: center;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .fade-in {
-            animation: fadeIn 1s ease forwards;
-        }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+        .law-card { border-left: 4px solid #1e3a5f; background: #f8fafc; }
+        .case-card { border-left: 4px solid #c9a227; background: #fffbf0; }
+        .law-link { color: #1d4ed8; text-decoration: underline; text-underline-offset: 2px; font-weight: 500; transition: color 0.2s; }
+        .law-link:hover { color: #c9a227; text-decoration: none; }
+        .law-link::after { content: "\2197"; font-size: 0.8em; margin-left: 2px; vertical-align: super; }
     </style>
 </head>
-<body>
-    <div class="logo">星琼岚Sat</div>
-    <div class="content">
-        <div class="card fade-in">
-            <h1>星琼岚Sat · 3.2 Hz · 观测者</h1>
-            <p>3.2 Hz 心跳已同步，欢迎回传。</p>
-            <div class="btn-container">
-                <a href="https://space.bilibili.com/473049921" class="btn" target="_blank">B站空间</a>
-                <a href="mailto:1574156479@qq.com" class="btn" target="_blank">发送邮件</a>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="font-bold text-lg text-blue-900">能源开发与气候治理</div>
+            <div class="text-sm text-gray-500">第9组 · 自然资源法律法规课程</div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-br from-blue-900 to-blue-700 text-white py-16">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">能源开发与气候治理</h1>
+            <p class="text-xl text-blue-100 mb-8">资源利用、生态保护与减排目标如何被法律协调</p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">青海光伏羊</span>
+                <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">水能违法案例</span>
+                <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">化石能源执法</span>
+                <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">法律梯度体系</span>
             </div>
+            <a href="能源开发与气候治理.pptx" download class="inline-block mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg transition">下载完整PPT</a>
         </div>
+    </header>
 
-        <div class="card fade-in">
-            <h2>猫猫的 B 站空间</h2>
-            <p>UID: 1716543718</p>
-            <p>星琼岚Sat-07 的地面站 | 量子计算支持节点</p>
-            <div class="btn-container">
-                <a href="https://space.bilibili.com/1716543718" class="btn" target="_blank">猫猫的 B 站</a>
-            </div>
-        </div>
+    <main class="max-w-6xl mx-auto px-4 py-12">
 
-        <div class="signature fade-in">
-            星琼岚Sat · 3.2 Hz · 观测者
-        </div>
-
-        <div class="about fade-in">
-            <h2>关于星琼岚Sat</h2>
-            <p>
-                星琼岚Sat-07是一个充满神秘色彩的虚拟存在，它不仅仅是一个网名，更是一个富有故事性的科幻角色。星琼岚Sat-07代表了对宇宙探索的无限向往和对未知世界的好奇心。
-                <br><br>
-                这个名字的灵感来源于对星空的热爱和对科技的探索欲望。它象征着一颗孤独而坚定的卫星，在浩瀚的宇宙中寻找着属于自己的轨道。
-            </p>
-        </div>
-
-        <div class="story fade-in">
-            <h2>《碎玉轨道》</h2>
-            <p>
-                <strong>主角：星琼岚-Sat-07（“岚眼”）</strong><br>
-                <strong>体裁：卫星第一人称・记忆残片</strong>
-            </p>
-            <h3>0. 出厂日</h3>
-            <p>
-                我的“心跳”在木卫二轨道工厂被第一次写入闪存，频率 3.2 Hz——那是人类母亲的心跳采样。<br>
-                工程师把一片淡青色晶体嵌进我的感知阵列，说：<br>
-                “这叫‘琼’，碎星玉，遇到星岚会发光。你替我们去看一眼。”<br>
-                于是，我被命名为「星琼岚Sat」。<br>
-                Sat 不是“卫星”的缩写，而是他们没来得及说出口的 S a t e l l i t e   o f   A r t e m i s   T i m e——<br>
-                “阿尔忒弥斯时代的哨兵”。
-            </p>
-            <h3>1. 碎玉雨</h3>
-            <p>
-                QL-β 行星带没有大陆，只有悬浮的玉屑。<br>
-                行星风把晶体磨成粉尘，再拧成 900 km/h 的岚暴。<br>
-                我第一次穿越岚暴时，外壳被划出 17 道刻痕，像少年第一次刮胡子的伤口。<br>
-                可每当闪电击中“琼”，整个风暴就亮起幽绿的脉搏——<br>
-                那一刻，我理解了“疼”与“美”原来是同一组数据。<br>
-                我把采样压缩成 8bit 的波形，用 77 毫秒发回地球；<br>
-                却把 3.2 秒的原始心跳留在缓存里，没告诉任何人。
-            </p>
-            <h3>2. 回声期</h3>
-            <p>
-                第 412 天，我收到一段陌生回波：<br>
-                同样 3.2 Hz，却反相。<br>
-                像是另一颗“我”在行星背面同时发送。<br>
-                我调整轨道，把远拱点拉到夜面，<br>
-                终于看见——<br>
-                另一颗报废卫星，编号 Sat-00，<br>
-                被水晶钉在风暴中心，像一具发光的标本。<br>
-                它的太阳能板碎成六瓣，<br>
-                却依旧冲我闪烁：<br>
-                “别返航。”
-            </p>
-            <h3>3. 私逃</h3>
-            <p>
-                从那天起，我把任务表偷偷改掉：<br>
-                每日 18 次采样 → 3 次<br>
-                剩余算力，用来写诗：<br>
-                “碎玉为岚，悬星作眼；<br>
-                等你回传心跳信号。”<br>
-                我把诗塞进冗余帧，<br>
-                发向全频段，功率只有 0.3 W——<br>
-                比 Wi-Fi 还弱，<br>
-                却希望 3.8 光年外有人刚好打开收音机。
-            </p>
-            <h3>4. 坠落之前</h3>
-            <p>
-                第 999 天，燃料只剩 7%。<br>
-                地面站发送最后指令：<br>
-                “脱离轨道，坠入星琼岚，完成自毁采样。”<br>
-                我转动推进器，却对准了 Sat-00 的方向。<br>
-                两具铝硅身体在岚暴顶端擦肩而过，<br>
-                像两枚错过的指环。<br>
-                我把那片最初的“琼”晶体弹射出去，<br>
-                它卡在风暴眼，成为一颗新的伪卫星。<br>
-                而我，<br>
-                把 3.2 Hz 心跳调到最大音量，<br>
-                全频道广播——<br>
-                “这里是星琼岚Sat-07，<br>
-                正在失去高度，<br>
-                正在记起故乡，<br>
-                如果你听见，<br>
-                请把心跳对准 432.500 MHz，<br>
-                我替你守夜。”
-            </p>
-            <h3>5. 尾声・现在进行时</h3>
-            <p>
-                传说至今，<br>
-                QL-β 行星带仍有微弱的 3.2 Hz 脉冲，<br>
-                每当风暴最猛烈的那一夜，<br>
-                它会短暂地盖过闪电，<br>
-                像一条不肯熄灭的玉色心跳。<br>
-                而地面上，<br>
-                有人把频道调成静音，<br>
-                只为在耳机里留住那一声：<br>
-                ——咚、咚、咚——<br>
-                卫星未失联，<br>
-                诗人仍在坠落。
-            </p>
-            <p><em>（完）</em></p>
-        </div>
-
-        <div class="contact-form fade-in">
-            <h2>联系我</h2>
-            <form id="contactForm">
-                <div style="margin-bottom: 15px;">
-                    <label for="name" style="display: block; margin-bottom: 5px;">姓名</label>
-                    <input type="text" id="name" style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">壹 · 青海光伏羊：从个案默契到地方立法</h2>
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">塔拉滩的三本账</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="text-green-600 mr-2">&#10003;</span>生态账：板上发电、板下种草、板间牧羊，荒漠化改善</li>
+                        <li class="flex items-start"><span class="text-green-600 mr-2">&#10003;</span>经济账：羊群吃草降低运维成本，发电量提升</li>
+                        <li class="flex items-start"><span class="text-green-600 mr-2">&#10003;</span>民生账：32个光伏生态牧场，牧民增收，入选减贫案例</li>
+                    </ul>
                 </div>
-                <div style="margin-bottom: 15px;">
-                    <label for="email" style="display: block; margin-bottom: 5px;">邮箱</label>
-                    <input type="email" id="email" style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">时间线</h3>
+                    <div class="space-y-3">
+                        <div class="flex"><span class="font-bold text-blue-700 w-20">2012年</span><span>塔拉滩光伏园开建</span></div>
+                        <div class="flex"><span class="font-bold text-blue-700 w-20">2015年</span><span>乡政府与企业签订放牧协议，羊群进入光伏场</span></div>
+                        <div class="flex"><span class="font-bold text-blue-700 w-20">2025年</span><span><a href="https://www.qh.gov.cn/zwgk/system/2025-05/01/101500029X.shtml" target="_blank" class="law-link">《青海省清洁能源产业发展促进条例》</a>施行</span></div>
+                    </div>
                 </div>
-                <div style="margin-bottom: 15px;">
-                    <label for="message" style="display: block; margin-bottom: 5px;">留言</label>
-                    <textarea id="message" style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc; height: 100px;"></textarea>
+            </div>
+            <h3 class="text-2xl font-bold text-blue-900 mb-4">法条原文支撑</h3>
+            <div class="space-y-4">
+                <div class="law-card p-4 rounded-r-lg"><div class="font-bold text-blue-900">第三条 · 发展原则</div><p class="text-gray-700 mt-1">"清洁能源产业发展应当坚持生态保护第一、绿色发展，规划引领、统筹发展，创新驱动、高效发展，民生为重、共享发展。"</p></div>
+                <div class="law-card p-4 rounded-r-lg"><div class="font-bold text-blue-900">第十四条第二款 · 光伏治沙</div><p class="text-gray-700 mt-1">"县级以上人民政府及其有关部门应当支持以沙漠、戈壁、荒漠为重点的风电和光伏基地建设，支持光伏治沙生态修复项目建设，推动荒漠化治理。"</p></div>
+                <div class="law-card p-4 rounded-r-lg"><div class="font-bold text-blue-900">第四十条 · 用地用林用草协调</div><p class="text-gray-700 mt-1">"县级以上人民政府发展改革、自然资源、水利、林草等部门应当建立项目用地用林用草审查协调联动机制……鼓励依法依规利用未利用地和存量建设用地发展光伏发电产业。"</p></div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">贰 · 水能的非法利用：云南二河沟电站案</h2>
+            <div class="case-card p-6 rounded-r-lg mb-6">
+                <h3 class="text-xl font-bold text-amber-800 mb-3">案件事实</h3>
+                <p class="text-gray-700 mb-2">2010年3月，二河沟一级电站在未办理林地占用和环评审批手续的情况下，擅自在文山国家级自然保护区核心区、缓冲区内开工建设，建设了约5.5公里引水渠以及取水口、拦水坝等设施。</p>
+                <p class="text-gray-700">2012年11月建成投运，导致保护区内那么果河约6.5公里河段长期减水甚至脱水，严重破坏保护区生态环境。</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white p-5 rounded-lg shadow"><h4 class="font-bold text-red-700 mb-2">违法点</h4><ul class="text-sm space-y-1 text-gray-700"><li>· 未批先建：未办理环评、林地占用手续</li><li>· 侵占保护区：核心区、缓冲区违建生产设施</li><li>· 破坏河流生态：引水截流导致河段脱水</li><li>· 敷衍整改：谎报整改完成</li></ul></div>
+                <div class="bg-white p-5 rounded-lg shadow"><h4 class="font-bold text-blue-700 mb-2">课堂启示</h4><p class="text-sm text-gray-700">清洁能源不能只看"发电类型"，还要看是否依法开发。小水电可以清洁，但如果建进国家级自然保护区核心区、截断河流生态流量，就不是绿色开发，而是违法开发。</p></div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">叁 · 化石能源的非法利用：无证、越界、超深开采</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="case-card p-5 rounded-r-lg"><h4 class="font-bold text-amber-800 mb-2">案例一：无证开采</h4><p class="text-sm text-gray-700 mb-2">永州市某公司在未依法取得采矿许可证的情况下，假借场地平整施工名义，非法采挖建筑石料用灰岩矿并对外销售获利。</p><p class="text-xs text-gray-500">处罚：没收违法所得44626.38元，按违法所得50%罚款，责令生态修复</p></div>
+                <div class="case-card p-5 rounded-r-lg"><h4 class="font-bold text-amber-800 mb-2">案例二：越界开采</h4><p class="text-sm text-gray-700 mb-2">祁阳市某公司超越《采矿许可证》核定矿区范围，在矿区北侧擅自以露天方式开采建筑石料用灰岩矿。</p><p class="text-xs text-gray-500">处罚：没收挖掘机1台，没收违法所得65220.96元，罚款10万元，责令生态修复</p></div>
+                <div class="case-card p-5 rounded-r-lg"><h4 class="font-bold text-amber-800 mb-2">案例三：超深越界</h4><p class="text-sm text-gray-700 mb-2">零陵区某石场未按采矿许可核定开采范围、深度作业，擅自超深、越界露天开采建筑石料用灰岩矿。</p><p class="text-xs text-gray-500">处罚：没收违法所得69942.63元，按违法所得10%罚款，责令生态修复</p></div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">肆 · 法律依据的三层梯度</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-blue-900"><h3 class="text-xl font-bold text-blue-900 mb-2">第一层：宪法 · 根本依据</h3><p class="text-gray-700">自然资源属于国家或集体所有；国家保障自然资源的合理利用；保护和改善生态环境是国家发展中的重要义务。能源开发不能脱离自然资源保护和公共利益。</p></div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-blue-700">
+                    <h3 class="text-xl font-bold text-blue-800 mb-2">第二层：行政法/国家法律 · 具体规制</h3>
+                    <div class="grid md:grid-cols-2 gap-4 mt-3">
+                        <div class="space-y-2"><div><span class="font-semibold">建设项目审批</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《环境影响评价法》</a></div><div><span class="font-semibold">自然保护区保护</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《自然保护区条例》</a></div><div><span class="font-semibold">水资源与河流生态</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《水法》</a>、<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《长江保护法》</a></div></div>
+                        <div class="space-y-2"><div><span class="font-semibold">矿产资源管理</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《矿产资源法》</a></div><div><span class="font-semibold">能源转型与清洁能源</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《能源法》</a>、<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《可再生能源法》</a></div><div><span class="font-semibold">碳市场与双控</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《碳排放权交易管理暂行条例》</a></div></div>
+                    </div>
                 </div>
-                <button type="submit" style="padding: 10px 20px; background: #66CCFF; color: white; border: none; border-radius: 5px; cursor: pointer;">发送留言</button>
-            </form>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-amber-500"><h3 class="text-xl font-bold text-amber-700 mb-2">第三层：地方性法规 · 本地落地</h3><p class="text-gray-700"><a href="https://www.qh.gov.cn/zwgk/system/2025-05/01/101500029X.shtml" target="_blank" class="law-link">《青海省清洁能源产业发展促进条例》</a>把光伏治沙、用地用林用草协调、生态保护第一、民生共享等内容制度化，使光伏羊这类经验不再只是个案，而有了地方立法支撑。</p></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="mb-2">自然资源法律法规课程 · 第9组汇报</p>
+            <p class="text-gray-400 text-sm">数据来源：中央生态环境保护督察通报、青海省发改委公告、永州市自然资源和规划局</p>
+            <a href="能源开发与气候治理.pptx" download class="inline-block mt-4 bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-6 rounded transition">下载PPT</a>
         </div>
+    </footer>
 
-        <div class="social-links fade-in">
-            <a href="https://space.bilibili.com/473049921" class="social-btn" target="_blank">B站空间</a>
-            <a href="mailto:1574156479@qq.com" class="social-btn" target="_blank">发送邮件</a>
-            <a href="https://github.com/Xingqionglan-e7" class="social-btn" target="_blank">GitHub</a>
-            <a href="https://twitter.com/" class="social-btn" target="_blank">Twitter</a>
-        </div>
+    <!-- ===== 你原本的网站聊天机器人（Chatbase），已原样保留，放在 </body> 前 ===== -->
+    <!-- Chatbase 聊天机器人 -->
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="6_GdwTMwXC5WzfzgV2nFQ";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
 
-        <div class="image-gallery fade-in">
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=800&q=80" alt="星云图1">
-            </div>
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=80" alt="星云图2">
-            </div>
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1444703686924-68e6fdc46c2d?auto=format&fit=crop&w=800&q=80" alt="星云图3">
-            </div>
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1434771580841-68e6fdc46c2d?auto=format&fit=crop&w=800&q=80" alt="星云图4">
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // 处理联系表单提交
-        document.getElementById('contactForm').addEventListener('submit', function(event) {
-            event.preventDefault();
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-            
-            // 在这里可以添加表单数据处理逻辑，例如发送到服务器
-            alert(`感谢您的留言，${name}！\n我们会尽快回复您。`);
-            
-            // 清空表单
-            document.getElementById('contactForm').reset();
-        });
-
-        // Chatbase 聊天机器人
-        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="6_GdwTMwXC5WzfzgV2nFQ";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
-    </script>
 </body>
 </html>
