@@ -9,23 +9,15 @@
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
         .law-card { border-left: 4px solid #1e3a5f; background: #f8fafc; }
         .case-card { border-left: 4px solid #c9a227; background: #fffbf0; }
-        .law-link { 
-            color: #1d4ed8; 
-            text-decoration: underline; 
+        .law-link {
+            color: #1d4ed8;
+            text-decoration: underline;
             text-underline-offset: 2px;
             font-weight: 500;
             transition: color 0.2s;
         }
-        .law-link:hover { 
-            color: #c9a227; 
-            text-decoration: none;
-        }
-        .law-link::after {
-            content: "↗";
-            font-size: 0.8em;
-            margin-left: 2px;
-            vertical-align: super;
-        }
+        .law-link:hover { color: #c9a227; text-decoration: none; }
+        .law-link::after { content: "\2197"; font-size: 0.8em; margin-left: 2px; vertical-align: super; }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
@@ -49,8 +41,8 @@
                 <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">化石能源执法</span>
                 <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">法律梯度体系</span>
             </div>
-            <a href="能源开发与气候治理.pptx" download class="inline-block mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg transition">
-                 下载完整PPT
+            <a href="能源开发与气候治理.pptx" download="第9组汇报PPT.pptx" class="inline-block mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg transition">
+                下载完整PPT
             </a>
         </div>
     </header>
@@ -61,7 +53,7 @@
         <!-- 第一部分：光伏羊 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">壹 · 青海光伏羊：从个案默契到地方立法</h2>
-            
+
             <div class="grid md:grid-cols-2 gap-8 mb-8">
                 <div>
                     <h3 class="text-xl font-semibold mb-3">塔拉滩的三本账</h3>
@@ -76,13 +68,14 @@
                     <div class="space-y-3">
                         <div class="flex"><span class="font-bold text-blue-700 w-20">2012年</span><span>塔拉滩光伏园开建</span></div>
                         <div class="flex"><span class="font-bold text-blue-700 w-20">2015年</span><span>乡政府与企业签订放牧协议，羊群进入光伏场</span></div>
-                        <div class="flex"><span class="font-bold text-blue-700 w-20">2025年</span><span><a href="https://fgw.qinghai.gov.cn/xxgk_6790/zcfg/dfxfg/202505/t20250501_198405.html" target="_blank" class="law-link">《青海省清洁能源产业发展促进条例》</a>施行</span></div>
+                        <div class="flex"><span class="font-bold text-blue-700 w-20">2025年</span><span>《青海省清洁能源产业发展促进条例》施行</span></div>
                     </div>
                 </div>
             </div>
 
-            <h3 class="text-2xl font-bold text-blue-900 mb-4">法条原文支撑</h3>
-            <div class="space-y-4">
+            <!-- 核心法条展示 -->
+            <h3 class="text-2xl font-bold text-blue-900 mb-4">核心法条支撑</h3>
+            <div class="space-y-4 mb-6">
                 <div class="law-card p-4 rounded-r-lg">
                     <div class="font-bold text-blue-900">第三条 · 发展原则</div>
                     <p class="text-gray-700 mt-1">"清洁能源产业发展应当坚持生态保护第一、绿色发展，规划引领、统筹发展，创新驱动、高效发展，民生为重、共享发展。"</p>
@@ -96,12 +89,53 @@
                     <p class="text-gray-700 mt-1">"县级以上人民政府发展改革、自然资源、水利、林草等部门应当建立项目用地用林用草审查协调联动机制……鼓励依法依规利用未利用地和存量建设用地发展光伏发电产业。"</p>
                 </div>
             </div>
+
+            <!-- 折叠面板：条例全文 -->
+            <div class="border border-gray-300 rounded-lg overflow-hidden">
+                <button class="w-full bg-gray-100 hover:bg-gray-200 text-left px-4 py-3 font-bold text-gray-700 flex justify-between items-center transition" onclick="toggleFullText()">
+                    <span>展开阅读：《青海省清洁能源产业发展促进条例》全文</span>
+                    <span id="toggle-icon">▼</span>
+                </button>
+                <div id="full-text-content" class="hidden p-6 bg-white max-h-[600px] overflow-y-auto text-sm leading-relaxed text-gray-800">
+                    <div class="text-center mb-6">
+                        <h4 class="text-xl font-bold">青海省清洁能源产业发展促进条例</h4>
+                        <p class="text-gray-500 text-xs mt-1">（2025年3月27日青海省第十四届人民代表大会常务委员会第十四次会议通过）</p>
+                    </div>
+                    <div class="space-y-4 text-justify">
+                        <p><strong>第一章 总 则</strong></p>
+                        <p><strong>第一条</strong> 为了促进清洁能源产业高质量发展，建设国家清洁能源产业高地，加快形成新质生产力，改善能源结构，保障能源安全，推进碳达峰碳中和，保护生态环境，促进绿色低碳发展，根据《中华人民共和国能源法》等法律、行政法规，结合本省实际，制定本条例。</p>
+                        <p><strong>第二条</strong> 本省行政区域内清洁能源产业发展的相关活动，适用本条例。<br>本条例所称清洁能源产业包括风能产业、太阳能产业、生物质能产业、水力发电产业、智能电网产业以及地热能、绿氢等其他清洁能源产业。</p>
+                        <p><strong>第三条</strong> 清洁能源产业发展应当坚持生态保护第一、绿色发展，规划引领、统筹发展，创新驱动、高效发展，民生为重、共享发展。</p>
+                        <p><strong>第四条</strong> 发展清洁能源产业应当严格落实生态保护红线、环境质量底线、资源利用上线和生态环境准入清单的管控要求，统筹推进生态环境保护和清洁能源产业发展。</p>
+                        <p><strong>第五条</strong> 县级以上人民政府应当加强对清洁能源产业发展工作的组织领导和统筹协调，将清洁能源产业发展纳入国民经济和社会发展规划，制定政策措施，及时研究解决重大问题。<br>园区管理机构应当根据职责负责清洁能源产业发展的相关工作。</p>
+                        <p><strong>第六条</strong> 县级以上人民政府能源主管部门负责本行政区域内清洁能源产业发展工作。<br>县级以上人民政府科技、工业和信息化、自然资源、生态环境、住房城乡建设、水利、农业农村、林草、市场监管、统计、气象等部门在各自职责范围内负责清洁能源产业发展相关工作。</p>
+                        <p><strong>第七条</strong> 鼓励各类市场主体参与清洁能源产业发展，依法保护其合法权益。</p>
+                        <p><strong>第八条</strong> 县级以上人民政府及其有关部门应当加强清洁能源产业发展的宣传和教育，普及节约能源、绿色发展等相关知识，引导全社会形成绿色低碳的生产生活方式和消费理念。<br>鼓励新闻媒体开展对清洁能源产业的宣传报道，发挥舆论引导作用。</p>
+
+                        <p><strong>第二章 发展规划</strong></p>
+                        <p><strong>第九条</strong> 省人民政府能源主管部门负责组织和协调全省清洁能源资源的调查，自然资源、农业农村、水利、气象等部门在各自职责范围内负责清洁能源资源的调查，并将调查结果报省人民政府能源主管部门汇总。</p>
+                        <p><strong>第十条</strong> 省人民政府能源主管部门以及工业和信息化、自然资源、农业农村等部门编制清洁能源产业发展相关规划。<br>市（州）、县级人民政府根据本地实际，编制本行政区域清洁能源产业发展相关规划。</p>
+                        <p><strong>第十一条</strong> 清洁能源产业发展相关规划应当符合国土空间规划、生态环境保护规划、水利规划等的要求。电力发展、电网等专项规划应当与清洁能源产业发展相关规划相衔接。<br>编制清洁能源产业发展相关规划应当征求有关部门、相关企业和行业组织以及有关专家等方面的意见，进行科学论证。</p>
+                        <p><strong>第十二条</strong> 县级以上人民政府相关部门应当组织实施清洁能源产业发展相关规划，分解落实目标任务，明确实施主体和责任。<br>清洁能源产业发展相关规划编制部门应当定期组织开展规划实施情况评估。根据评估结果确需对规划进行调整的，应当报经原批准机关同意，国家另有规定的除外。</p>
+
+                        <p><strong>第三章 开发利用</strong></p>
+                        <p><strong>第十三条</strong> 省人民政府能源主管部门应当加强清洁能源项目管理，建立健全项目审查、监管、退出等机制。</p>
+                        <p class="text-gray-400 italic text-center py-2">……（其余条款略，此处重点展示与课程相关的核心条款）……</p>
+                        <p><strong>第十四条</strong> 县级以上人民政府及其有关部门应当支持以沙漠、戈壁、荒漠为重点的风电和光伏基地建设，支持光伏治沙生态修复项目建设，推动荒漠化治理。</p>
+                        <p class="text-gray-400 italic text-center py-2">……（其余条款略，此处重点展示与课程相关的核心条款）……</p>
+                        <p><strong>第四十条</strong> 县级以上人民政府对列入国家、省重大项目清单的清洁能源项目，加强用地保障。<br>县级以上人民政府发展改革、自然资源、水利、林草等部门应当建立项目用地用林用草审查协调联动机制，按照国家有关规定保障用地、用林、用草、用水等合理需求。<br>在严格保护生态环境、符合国土空间规划的前提下，鼓励依法依规利用未利用地和存量建设用地发展光伏发电产业，对于油田、气田以及难以复垦或者修复的采煤沉陷区，推进其中的非耕地区域规划建设光伏基地。</p>
+
+                        <p><strong>第七章 附 则</strong></p>
+                        <p><strong>第四十三条</strong> 本条例自2025年5月1日起实施。</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- 第二部分：水能违法 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">贰 · 水能的非法利用：云南二河沟电站案</h2>
-            
+
             <div class="case-card p-6 rounded-r-lg mb-6">
                 <h3 class="text-xl font-bold text-amber-800 mb-3">案件事实</h3>
                 <p class="text-gray-700 mb-2">2010年3月，二河沟一级电站在未办理林地占用和环评审批手续的情况下，擅自在文山国家级自然保护区核心区、缓冲区内开工建设，建设了约5.5公里引水渠以及取水口、拦水坝等设施。</p>
@@ -128,7 +162,7 @@
         <!-- 第三部分：化石能源 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">叁 · 化石能源的非法利用：无证、越界、超深开采</h2>
-            
+
             <div class="grid md:grid-cols-3 gap-6">
                 <div class="case-card p-5 rounded-r-lg">
                     <h4 class="font-bold text-amber-800 mb-2">案例一：无证开采</h4>
@@ -151,7 +185,7 @@
         <!-- 第四部分：法律梯度 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">肆 · 法律依据的三层梯度</h2>
-            
+
             <div class="space-y-6">
                 <div class="bg-white p-6 rounded-lg shadow border-l-4 border-blue-900">
                     <h3 class="text-xl font-bold text-blue-900 mb-2">第一层：宪法 · 根本依据</h3>
@@ -174,7 +208,7 @@
                 </div>
                 <div class="bg-white p-6 rounded-lg shadow border-l-4 border-amber-500">
                     <h3 class="text-xl font-bold text-amber-700 mb-2">第三层：地方性法规 · 本地落地</h3>
-                    <p class="text-gray-700"><a href="https://fgw.qinghai.gov.cn/xxgk_6790/zcfg/dfxfg/202505/t20250501_198405.html" target="_blank" class="law-link">《青海省清洁能源产业发展促进条例》</a>把光伏治沙、用地用林用草协调、生态保护第一、民生共享等内容制度化，使光伏羊这类经验不再只是个案，而有了地方立法支撑。</p>
+                    <p class="text-gray-700">《青海省清洁能源产业发展促进条例》把光伏治沙、用地用林用草协调、生态保护第一、民生共享等内容制度化，使光伏羊这类经验不再只是个案，而有了地方立法支撑（条例原文见第一部分折叠面板）。</p>
                 </div>
             </div>
         </section>
@@ -186,11 +220,26 @@
         <div class="max-w-6xl mx-auto px-4 text-center">
             <p class="mb-2">自然资源法律法规课程 · 第9组汇报</p>
             <p class="text-gray-400 text-sm">数据来源：中央生态环境保护督察通报、青海省发改委公告、永州市自然资源和规划局</p>
-            <a href="能源开发与气候治理.pptx" download class="inline-block mt-4 bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-6 rounded transition">
-                 下载PPT
+            <a href="能源开发与气候治理.pptx" download="第9组汇报PPT.pptx" class="inline-block mt-4 bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-6 rounded transition">
+                下载PPT
             </a>
         </div>
     </footer>
+
+    <!-- 折叠面板控制脚本 -->
+    <script>
+        function toggleFullText() {
+            var content = document.getElementById('full-text-content');
+            var icon = document.getElementById('toggle-icon');
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.textContent = '▲';
+            } else {
+                content.classList.add('hidden');
+                icon.textContent = '▼';
+            }
+        }
+    </script>
 
     <!-- Chatbase 聊天机器人 (稳定版) -->
     <script>
@@ -205,7 +254,7 @@
         domain="www.chatbase.co"
         defer>
     </script>
-    <!-- 兜底机制：如果3秒后还没加载出来，强制触发 -->
+    <!-- 兜底机制：3秒后若未加载出来，强制触发 -->
     <script>
         setTimeout(function() {
             if (!document.querySelector('iframe[src*="chatbase"]')) {
