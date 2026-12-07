@@ -9,13 +9,29 @@
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
         .law-card { border-left: 4px solid #1e3a5f; background: #f8fafc; }
         .case-card { border-left: 4px solid #c9a227; background: #fffbf0; }
-        .law-link { color: #1d4ed8; text-decoration: underline; text-underline-offset: 2px; font-weight: 500; transition: color 0.2s; }
-        .law-link:hover { color: #c9a227; text-decoration: none; }
-        .law-link::after { content: "\2197"; font-size: 0.8em; margin-left: 2px; vertical-align: super; }
+        /* 法条链接样式 */
+        .law-link { 
+            color: #1d4ed8; 
+            text-decoration: underline; 
+            text-underline-offset: 2px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .law-link:hover { 
+            color: #c9a227; 
+            text-decoration: none;
+        }
+        .law-link::after {
+            content: "↗";
+            font-size: 0.8em;
+            margin-left: 2px;
+            vertical-align: super;
+        }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
 
+    <!-- 顶部导航 -->
     <nav class="bg-white shadow-sm sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
             <div class="font-bold text-lg text-blue-900">能源开发与气候治理</div>
@@ -23,6 +39,7 @@
         </div>
     </nav>
 
+    <!-- 封面区 -->
     <header class="bg-gradient-to-br from-blue-900 to-blue-700 text-white py-16">
         <div class="max-w-6xl mx-auto px-4 text-center">
             <h1 class="text-4xl font-bold mb-4">能源开发与气候治理</h1>
@@ -33,21 +50,26 @@
                 <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">化石能源执法</span>
                 <span class="bg-blue-800 px-4 py-2 rounded-full text-sm">法律梯度体系</span>
             </div>
-            <a href="能源开发与气候治理.pptx" download class="inline-block mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg transition">下载完整PPT</a>
+            <a href="能源开发与气候治理.pptx" download class="inline-block mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-lg transition">
+                 下载完整PPT
+            </a>
         </div>
     </header>
 
+    <!-- 主体内容 -->
     <main class="max-w-6xl mx-auto px-4 py-12">
 
+        <!-- 第一部分：光伏羊 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">壹 · 青海光伏羊：从个案默契到地方立法</h2>
+            
             <div class="grid md:grid-cols-2 gap-8 mb-8">
                 <div>
                     <h3 class="text-xl font-semibold mb-3">塔拉滩的三本账</h3>
                     <ul class="space-y-2 text-gray-700">
-                        <li class="flex items-start"><span class="text-green-600 mr-2">&#10003;</span>生态账：板上发电、板下种草、板间牧羊，荒漠化改善</li>
-                        <li class="flex items-start"><span class="text-green-600 mr-2">&#10003;</span>经济账：羊群吃草降低运维成本，发电量提升</li>
-                        <li class="flex items-start"><span class="text-green-600 mr-2">&#10003;</span>民生账：32个光伏生态牧场，牧民增收，入选减贫案例</li>
+                        <li class="flex items-start"><span class="text-green-600 mr-2">✓</span>生态账：板上发电、板下种草、板间牧羊，荒漠化改善</li>
+                        <li class="flex items-start"><span class="text-green-600 mr-2">✓</span>经济账：羊群吃草降低运维成本，发电量提升</li>
+                        <li class="flex items-start"><span class="text-green-600 mr-2">✓</span>民生账：32个光伏生态牧场，牧民增收，入选减贫案例</li>
                     </ul>
                 </div>
                 <div>
@@ -59,64 +81,142 @@
                     </div>
                 </div>
             </div>
+
             <h3 class="text-2xl font-bold text-blue-900 mb-4">法条原文支撑</h3>
             <div class="space-y-4">
-                <div class="law-card p-4 rounded-r-lg"><div class="font-bold text-blue-900">第三条 · 发展原则</div><p class="text-gray-700 mt-1">"清洁能源产业发展应当坚持生态保护第一、绿色发展，规划引领、统筹发展，创新驱动、高效发展，民生为重、共享发展。"</p></div>
-                <div class="law-card p-4 rounded-r-lg"><div class="font-bold text-blue-900">第十四条第二款 · 光伏治沙</div><p class="text-gray-700 mt-1">"县级以上人民政府及其有关部门应当支持以沙漠、戈壁、荒漠为重点的风电和光伏基地建设，支持光伏治沙生态修复项目建设，推动荒漠化治理。"</p></div>
-                <div class="law-card p-4 rounded-r-lg"><div class="font-bold text-blue-900">第四十条 · 用地用林用草协调</div><p class="text-gray-700 mt-1">"县级以上人民政府发展改革、自然资源、水利、林草等部门应当建立项目用地用林用草审查协调联动机制……鼓励依法依规利用未利用地和存量建设用地发展光伏发电产业。"</p></div>
+                <div class="law-card p-4 rounded-r-lg">
+                    <div class="font-bold text-blue-900">第三条 · 发展原则</div>
+                    <p class="text-gray-700 mt-1">"清洁能源产业发展应当坚持生态保护第一、绿色发展，规划引领、统筹发展，创新驱动、高效发展，民生为重、共享发展。"</p>
+                </div>
+                <div class="law-card p-4 rounded-r-lg">
+                    <div class="font-bold text-blue-900">第十四条第二款 · 光伏治沙</div>
+                    <p class="text-gray-700 mt-1">"县级以上人民政府及其有关部门应当支持以沙漠、戈壁、荒漠为重点的风电和光伏基地建设，支持光伏治沙生态修复项目建设，推动荒漠化治理。"</p>
+                </div>
+                <div class="law-card p-4 rounded-r-lg">
+                    <div class="font-bold text-blue-900">第四十条 · 用地用林用草协调</div>
+                    <p class="text-gray-700 mt-1">"县级以上人民政府发展改革、自然资源、水利、林草等部门应当建立项目用地用林用草审查协调联动机制……鼓励依法依规利用未利用地和存量建设用地发展光伏发电产业。"</p>
+                </div>
             </div>
         </section>
 
+        <!-- 第二部分：水能违法 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">贰 · 水能的非法利用：云南二河沟电站案</h2>
+            
             <div class="case-card p-6 rounded-r-lg mb-6">
                 <h3 class="text-xl font-bold text-amber-800 mb-3">案件事实</h3>
                 <p class="text-gray-700 mb-2">2010年3月，二河沟一级电站在未办理林地占用和环评审批手续的情况下，擅自在文山国家级自然保护区核心区、缓冲区内开工建设，建设了约5.5公里引水渠以及取水口、拦水坝等设施。</p>
                 <p class="text-gray-700">2012年11月建成投运，导致保护区内那么果河约6.5公里河段长期减水甚至脱水，严重破坏保护区生态环境。</p>
             </div>
+
             <div class="grid md:grid-cols-2 gap-6">
-                <div class="bg-white p-5 rounded-lg shadow"><h4 class="font-bold text-red-700 mb-2">违法点</h4><ul class="text-sm space-y-1 text-gray-700"><li>· 未批先建：未办理环评、林地占用手续</li><li>· 侵占保护区：核心区、缓冲区违建生产设施</li><li>· 破坏河流生态：引水截流导致河段脱水</li><li>· 敷衍整改：谎报整改完成</li></ul></div>
-                <div class="bg-white p-5 rounded-lg shadow"><h4 class="font-bold text-blue-700 mb-2">课堂启示</h4><p class="text-sm text-gray-700">清洁能源不能只看"发电类型"，还要看是否依法开发。小水电可以清洁，但如果建进国家级自然保护区核心区、截断河流生态流量，就不是绿色开发，而是违法开发。</p></div>
+                <div class="bg-white p-5 rounded-lg shadow">
+                    <h4 class="font-bold text-red-700 mb-2">违法点</h4>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li>• 未批先建：未办理环评、林地占用手续</li>
+                        <li>• 侵占保护区：核心区、缓冲区违建生产设施</li>
+                        <li>• 破坏河流生态：引水截流导致河段脱水</li>
+                        <li>• 敷衍整改：谎报整改完成</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-5 rounded-lg shadow">
+                    <h4 class="font-bold text-blue-700 mb-2">课堂启示</h4>
+                    <p class="text-sm text-gray-700">清洁能源不能只看"发电类型"，还要看是否依法开发。小水电可以清洁，但如果建进国家级自然保护区核心区、截断河流生态流量，就不是绿色开发，而是违法开发。</p>
+                </div>
             </div>
         </section>
 
+        <!-- 第三部分：化石能源 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">叁 · 化石能源的非法利用：无证、越界、超深开采</h2>
+            
             <div class="grid md:grid-cols-3 gap-6">
-                <div class="case-card p-5 rounded-r-lg"><h4 class="font-bold text-amber-800 mb-2">案例一：无证开采</h4><p class="text-sm text-gray-700 mb-2">永州市某公司在未依法取得采矿许可证的情况下，假借场地平整施工名义，非法采挖建筑石料用灰岩矿并对外销售获利。</p><p class="text-xs text-gray-500">处罚：没收违法所得44626.38元，按违法所得50%罚款，责令生态修复</p></div>
-                <div class="case-card p-5 rounded-r-lg"><h4 class="font-bold text-amber-800 mb-2">案例二：越界开采</h4><p class="text-sm text-gray-700 mb-2">祁阳市某公司超越《采矿许可证》核定矿区范围，在矿区北侧擅自以露天方式开采建筑石料用灰岩矿。</p><p class="text-xs text-gray-500">处罚：没收挖掘机1台，没收违法所得65220.96元，罚款10万元，责令生态修复</p></div>
-                <div class="case-card p-5 rounded-r-lg"><h4 class="font-bold text-amber-800 mb-2">案例三：超深越界</h4><p class="text-sm text-gray-700 mb-2">零陵区某石场未按采矿许可核定开采范围、深度作业，擅自超深、越界露天开采建筑石料用灰岩矿。</p><p class="text-xs text-gray-500">处罚：没收违法所得69942.63元，按违法所得10%罚款，责令生态修复</p></div>
+                <div class="case-card p-5 rounded-r-lg">
+                    <h4 class="font-bold text-amber-800 mb-2">案例一：无证开采</h4>
+                    <p class="text-sm text-gray-700 mb-2">永州市某公司在未依法取得采矿许可证的情况下，假借场地平整施工名义，非法采挖建筑石料用灰岩矿并对外销售获利。</p>
+                    <p class="text-xs text-gray-500">处罚：没收违法所得44626.38元，按违法所得50%罚款，责令生态修复</p>
+                </div>
+                <div class="case-card p-5 rounded-r-lg">
+                    <h4 class="font-bold text-amber-800 mb-2">案例二：越界开采</h4>
+                    <p class="text-sm text-gray-700 mb-2">祁阳市某公司超越《采矿许可证》核定矿区范围，在矿区北侧擅自以露天方式开采建筑石料用灰岩矿。</p>
+                    <p class="text-xs text-gray-500">处罚：没收挖掘机1台，没收违法所得65220.96元，罚款10万元，责令生态修复</p>
+                </div>
+                <div class="case-card p-5 rounded-r-lg">
+                    <h4 class="font-bold text-amber-800 mb-2">案例三：超深越界</h4>
+                    <p class="text-sm text-gray-700 mb-2">零陵区某石场未按采矿许可核定开采范围、深度作业，擅自超深、越界露天开采建筑石料用灰岩矿。</p>
+                    <p class="text-xs text-gray-500">处罚：没收违法所得69942.63元，按违法所得10%罚款，责令生态修复</p>
+                </div>
             </div>
         </section>
 
+        <!-- 第四部分：法律梯度 -->
         <section class="mb-16">
             <h2 class="text-3xl font-bold text-blue-900 mb-6 border-b-2 border-amber-500 pb-2">肆 · 法律依据的三层梯度</h2>
+            
             <div class="space-y-6">
-                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-blue-900"><h3 class="text-xl font-bold text-blue-900 mb-2">第一层：宪法 · 根本依据</h3><p class="text-gray-700">自然资源属于国家或集体所有；国家保障自然资源的合理利用；保护和改善生态环境是国家发展中的重要义务。能源开发不能脱离自然资源保护和公共利益。</p></div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-blue-900">
+                    <h3 class="text-xl font-bold text-blue-900 mb-2">第一层：宪法 · 根本依据</h3>
+                    <p class="text-gray-700">自然资源属于国家或集体所有；国家保障自然资源的合理利用；保护和改善生态环境是国家发展中的重要义务。能源开发不能脱离自然资源保护和公共利益。</p>
+                </div>
                 <div class="bg-white p-6 rounded-lg shadow border-l-4 border-blue-700">
                     <h3 class="text-xl font-bold text-blue-800 mb-2">第二层：行政法/国家法律 · 具体规制</h3>
                     <div class="grid md:grid-cols-2 gap-4 mt-3">
-                        <div class="space-y-2"><div><span class="font-semibold">建设项目审批</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《环境影响评价法》</a></div><div><span class="font-semibold">自然保护区保护</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《自然保护区条例》</a></div><div><span class="font-semibold">水资源与河流生态</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《水法》</a>、<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《长江保护法》</a></div></div>
-                        <div class="space-y-2"><div><span class="font-semibold">矿产资源管理</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《矿产资源法》</a></div><div><span class="font-semibold">能源转型与清洁能源</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《能源法》</a>、<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《可再生能源法》</a></div><div><span class="font-semibold">碳市场与双控</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《碳排放权交易管理暂行条例》</a></div></div>
+                        <div class="space-y-2">
+                            <div><span class="font-semibold">建设项目审批</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《环境影响评价法》</a></div>
+                            <div><span class="font-semibold">自然保护区保护</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《自然保护区条例》</a></div>
+                            <div><span class="font-semibold">水资源与河流生态</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《水法》</a>、<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《长江保护法》</a></div>
+                        </div>
+                        <div class="space-y-2">
+                            <div><span class="font-semibold">矿产资源管理</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《矿产资源法》</a></div>
+                            <div><span class="font-semibold">能源转型与清洁能源</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《能源法》</a>、<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《可再生能源法》</a></div>
+                            <div><span class="font-semibold">碳市场与双控</span>：<a href="https://flk.npc.gov.cn/" target="_blank" class="law-link">《碳排放权交易管理暂行条例》</a></div>
+                        </div>
                     </div>
                 </div>
-                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-amber-500"><h3 class="text-xl font-bold text-amber-700 mb-2">第三层：地方性法规 · 本地落地</h3><p class="text-gray-700"><a href="https://www.qh.gov.cn/zwgk/system/2025-05/01/101500029X.shtml" target="_blank" class="law-link">《青海省清洁能源产业发展促进条例》</a>把光伏治沙、用地用林用草协调、生态保护第一、民生共享等内容制度化，使光伏羊这类经验不再只是个案，而有了地方立法支撑。</p></div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-amber-500">
+                    <h3 class="text-xl font-bold text-amber-700 mb-2">第三层：地方性法规 · 本地落地</h3>
+                    <p class="text-gray-700"><a href="https://www.qh.gov.cn/zwgk/system/2025-05/01/101500029X.shtml" target="_blank" class="law-link">《青海省清洁能源产业发展促进条例》</a>把光伏治沙、用地用林用草协调、生态保护第一、民生共享等内容制度化，使光伏羊这类经验不再只是个案，而有了地方立法支撑。</p>
+                </div>
             </div>
         </section>
 
     </main>
 
+    <!-- 页脚 -->
     <footer class="bg-gray-800 text-white py-8">
         <div class="max-w-6xl mx-auto px-4 text-center">
             <p class="mb-2">自然资源法律法规课程 · 第9组汇报</p>
             <p class="text-gray-400 text-sm">数据来源：中央生态环境保护督察通报、青海省发改委公告、永州市自然资源和规划局</p>
-            <a href="能源开发与气候治理.pptx" download class="inline-block mt-4 bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-6 rounded transition">下载PPT</a>
+            <a href="能源开发与气候治理.pptx" download class="inline-block mt-4 bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-6 rounded transition">
+                 下载PPT
+            </a>
         </div>
     </footer>
 
-    <!-- ===== 你原本的网站聊天机器人（Chatbase），已原样保留，放在 </body> 前 ===== -->
-    <!-- Chatbase 聊天机器人 -->
-    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="6_GdwTMwXC5WzfzgV2nFQ";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
-
+    <!-- Chatbase 聊天机器人 (稳定版) -->
+    <script>
+        window.embeddedChatbotConfig = {
+            chatbotId: "6_GdwTMwXC5WzfzgV2nFQ",
+            domain: "www.chatbase.co"
+        };
+    </script>
+    <script
+        src="https://www.chatbase.co/embed.min.js"
+        id="6_GdwTMwXC5WzfzgV2nFQ"
+        domain="www.chatbase.co"
+        defer>
+    </script>
+    <!-- 兜底机制：如果3秒后还没加载出来，强制触发 -->
+    <script>
+        setTimeout(function() {
+            if (!document.querySelector('iframe[src*="chatbase"]')) {
+                var s = document.createElement('script');
+                s.src = "https://www.chatbase.co/embed.min.js";
+                s.id = "6_GdwTMwXC5WzfzgV2nFQ";
+                s.domain = "www.chatbase.co";
+                document.body.appendChild(s);
+            }
+        }, 3000);
+    </script>
 </body>
 </html>
